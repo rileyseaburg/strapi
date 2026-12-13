@@ -13,7 +13,7 @@
   "dependencies": {
     "apollo-server-koa": "2.9.12",
     "dataloader": "^1.4.0",
-    "glob": "^7.1.4",
+    "glob": "^14.0.6",
     "graphql": "^14.3.0",
     "graphql-depth-limit": "^1.1.0",
     "graphql-iso-date": "^3.6.1",
