@@ -37,7 +37,7 @@
     "uuid": "^3.1.0"
   },
   "devDependencies": {
-    "koa": "^2.8.0"
+    "koa": "^3.3.1"
   },
   "author": {
     "name": "Strapi team",
